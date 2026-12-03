@@ -32,7 +32,7 @@ Full course material (HW, quiz, exam, handout) repo: [https://github.com/lgw2/cs
 |13 (11/16-11/20)|[Written HW 11](https://github.com/lgw2/cs332-fall2026-public/blob/main/written_hw/graph_dp_NP/main.pdf)<br> [PL HW 8](https://us.prairielearn.com/pl/course_instance/221185/assessment/2750348)<br> Quiz 9|[P vs. NP](/files/teaching/csci332_fall2026/lectures/np_hardness_1.pdf)|[NP-hardness](/files/teaching/csci332_fall2026/lectures/np_hardness_2.pdf)|Quiz 9 + [SAT](/files/teaching/csci332_fall2026/lectures/circuit_sat.pdf)|||
 |14 (11/23-11/27)|No written HW<br>No PL<br>No quiz|Project drafts<br><span class="redo-deadline">Last day to redo HW 8</span>|Thanksgiving travel day--no class|Thanksgiving break--no class|8||
 |15 (11/30-12/4)|No written HW<br>No PL<br>No quiz|Exam 2 practice<br><span class="redo-deadline">Last day to redo HW 9</span>|Exam 2 [practice 1](https://github.com/lgw2/cs332-fall2026-public/blob/main/exams/exam2/prac_1/main.pdf) [practice 2](https://github.com/lgw2/cs332-fall2026-public/blob/main/exams/exam2/prac_2/main.pdf)|Project presentations<br><span class="redo-deadline">Last day to redo quiz 7 (extended b.c. Thanksgiving) and quiz 8</span>|||
-|16 (12/7-12/11)|Cumulative Final (optional): 8am-10am Wednesday<br>UM course survey||<span class="redo-deadline">Last day to redo quiz 9, HW 10, 11, 12</span> ||||
+|16 (12/7-12/11)|Cumulative Final (optional): 8am-10am Wednesday<br>UM course survey||<span class="redo-deadline">Last day to redo quiz 9, HW 10, 11</span> ||||
 {: .course-schedule }
 
 
@@ -257,14 +257,14 @@ provided.
 ## Grading
 
 You will be graded on the following:
-* 40% exams: two in-class exams throughout the semester, worth 20% each. The
+* 41% exams: two in-class exams throughout the semester, worth 20% each. The
 * final is cumulative but optional and can be taken to
 boost your exam grade. In particular, your exam grade will be `max(avg(exam1,
 exam2), final)` .
-* 20% weekly quizzes
-* 10%: final project
-* 10% written homework
-* 10% participation (recorded via attendance)
+* 21% weekly quizzes
+* 11%: final project
+* 11% written homework
+* 11% participation (recorded via attendance)
 * 5% PrairieLearn homework. (Note: if you receive less than 50% on the associated quiz, your PL score is set to 0.)
 
 Your grade will be determined by your total score as follows:
@@ -280,7 +280,7 @@ come and may still get the max points even if you still are confused when we sta
 
 ### Participation
 
-Your particiapation grade will be based on lecture attendance. You can make up
+Your participation grade will be based on lecture attendance. You can make participation
 lecture attendance by attending office hours or in other ways; please contact
 Lucy if you need to arrange another way to make up attendance.
 
