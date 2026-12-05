@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P vs. NP Betting Pool</title>
+  <meta name="description" content="Bet on whether the P versus NP problem is resolved before UM's spring break.">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <!-- Site font and colours, without the menu or footer. -->
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/pvsnp/style.css">
+</head>
+<body>
+<main>
+<div class="pvsnp">
+  <header>
+    <h1>Will the <a href="https://en.wikipedia.org/wiki/P_versus_NP_problem" target="_blank" rel="noopener">P versus NP problem</a> be resolved before spring break?</h1>
+    <p class="pool" id="pool" aria-live="polite"></p>
+  </header>
+
+  <section class="card">
+    <h2>Click the timeline to place your bet.</h2>
+    <p class="muted">Click <strong class="neq">above the line</strong> if you
+      bet that we will get a proof that P ≠ NP by spring break, or
+      <strong class="eq">below the line</strong> if you bet that we will get a proof
+      that P = NP before spring break. Click the <strong class="never">column on the right</strong>
+      if you think it won't be resolved either way. Hover over the dots to see other people's
+      bets. Winners split the whole pot! Bets are $5. Instructions will be sent in email if you fill out the form.</p>
+    <div id="chart" class="chart"></div>
+    <div id="tooltip" class="tooltip" hidden></div>
+    <p class="muted" id="summary"></p>
+  </section>
+
+  <section class="card rules">
+    <h2>How you win</h2>
+    <ul>
+      <li><strong>What counts:</strong> a proof that P = NP or P ≠ NP that comes out and is accepted by the
+        community. The resolution date is the day that proof came out.</li>
+      <li><strong>If it's resolved by March 12, 2027:</strong> the winner is whoever picked the right answer
+        and the latest date that's <em>on or before</em> the day it was resolved. Like <i>The Price Is Right</i>:
+        closest without going over.</li>
+      <li><strong>If it isn't resolved by then:</strong> everyone who bet “not resolved by March 12, 2027” wins.</li>
+    </ul>
+  </section>
+
+  <dialog id="dialog">
+    <form id="bet-form" novalidate>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-detail" class="muted"></p>
+      <div id="date-fields">
+        <label class="field">
+          <span>Date</span>
+          <input type="date" id="date" name="date">
+        </label>
+        <fieldset class="field">
+          <legend>Answer</legend>
+          <div class="answers">
+            <label class="choice"><input type="radio" name="answer" value="P!=NP"> <span>P ≠ NP</span></label>
+            <label class="choice"><input type="radio" name="answer" value="P=NP"> <span>P = NP</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <p id="message" class="message" role="status"></p>
+      <div class="actions">
+        <button type="button" id="cancel" class="secondary">Cancel</button>
+        <a id="submit" class="button" href="#" target="_blank" rel="noopener">Continue to sign-up form</a>
+      </div>
+    </form>
+  </dialog>
+</div>
+</main>
+<script type="module" src="/pvsnp/app.js"></script>
+</body>
+</html>
