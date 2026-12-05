@@ -239,3 +239,26 @@ blockquote {
     font-size: 17px;
   }
 }
+
+/* Photo grids (fun page) */
+/* Desktop: photos side by side, same height, uncropped; wraps if they don't fit */
+.photo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 2rem;
+}
+.photo-grid figure { margin: 0; max-width: 100%; }
+.photo-grid img {
+  height: 150px;
+  width: auto;
+  border-radius: 6px;
+  display: block;
+}
+.photo-grid figcaption { font-size: 0.85rem; color: #666; margin-top: 4px; }
+
+/* Phone: one full-width photo per row */
+@media (max-width: 700px) {
+  .photo-grid figure { width: 100%; }
+  .photo-grid img { width: 100%; height: auto; }
+}
