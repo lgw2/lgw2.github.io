@@ -7,10 +7,9 @@ date: 2025-01-16
 location: "Missoula, Montana"
 ---
 
-> **Note:** This seminar will not be offered in Fall 2026, but will be offered again in Spring 2027; see the course catalogue for details. In the meantime, consider registering for CSCI 451/558: Introduction to Bioinformatics or contacting Lucy to get involved with the lab.
+> **Note:** This will be offered for 1 credit in Spring 2027 as CSCI 494/595; see the course catalogue for details. The meeting time is listed as Mondays 12-12:50 but we will decide as a group in the first week if we want to change that time, so feel free to register even if you have a conflict at that time. Contact Lucy if you need a registration override.
 
-If you would like to join the Bioinformatics Seminar, email lucia.williams@umt.edu, or feel free to just show up! In Spring Semester 2026, we meet Wednesdays from 11-11:50am in
-Social Sciences 262.
+If you would like to join the Bioinformatics Seminar, email lucia.williams@umt.edu, or feel free to just show up! In Spring Semester 2027 we meet at time TBD. You can also register for credit (see above).
 
 ## Seminar goals
 
@@ -60,6 +59,14 @@ will have two leaders, who will lead two weeks of discussion of the paper.
     well and (2) something you are still confused about or would like to learn
     more about regarding the paper.
 
+## Spring 2027
+
+Schedule coming coon!
+
+## Fall 2026
+
+The seminar was not offered in Fall 2026 as CSCI 451/558, Bioinformatics, was offered instead.
+
 ## Spring 2026 schedule
 
 | Meeting date|paper|leaders|
@@ -81,6 +88,7 @@ will have two leaders, who will lead two weeks of discussion of the paper.
 | 4/22 |Paper 5--[Privacy-Preserving Pangenome Graphs](https://www.biorxiv.org/content/10.64898/2026.02.16.706152v1) or tbd |Grant, Jack |
 | 4/29 |Paper 5|Grant, Jack  |
 |  | No meeting, finals week! | |
+{: .course-schedule }
 
 ## Fall 2025 schedule
 
@@ -101,6 +109,7 @@ will have two leaders, who will lead two weeks of discussion of the paper.
 |11/21 |Paper 6--[Estimation of Phylogenetic Tree using Gene Sequencing Data](https://arxiv.org/pdf/2509.01407)|Afra, Alex, and Rusty|
 |11/28 |No meeting--Thanksgiving|
 |12/5 |Paper 6|
+{: .course-schedule }
 
 ## Spring 2025 schedule
 
@@ -123,3 +132,4 @@ will have two leaders, who will lead two weeks of discussion of the paper.
 | 13 (4/14-4/18) |Paper 5|
 | 14 (4/21-4/25) |RECOMB--no meeting|
 | 15 (4/28-5/2)  |Paper 6--[Logan: Planetary-Scale Genome Assembly Surveys Life’s Diversity](https://www.biorxiv.org/content/10.1101/2024.07.30.605881v1.full.pdf)|
+{: .course-schedule }
